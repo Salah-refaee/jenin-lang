@@ -26,8 +26,8 @@ Jenin follows a few simple principles:
 
 > [!CAUTION]
 > The current implementation dont even have a parser.
-> if you want to write a program, be sure you know how AST works
-> Sont worry, ill write a parser soon!
+> If you want to write a program, be sure you know how AST works.
+> Dont worry, ill write a parser soon!
 
 ---
 
