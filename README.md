@@ -1,7 +1,7 @@
 # The Jenin Project
 
 This is a reimplementation of my previous [Jenin Interpreter](https://github.com/Salah-refaee/jenin-interpreter) project, this reimplementation aims to:
-- make the language easier for other people (specially starters)
+- make the language easier for normal people (specially starters)
 - fixing some overhead issues with the AST-walking approach (this issue killed previous jenin's performance although it wa s already slow)
 - adding support for arabic syntax (optional, future-plans)
 > [!CAUTION]
@@ -21,7 +21,28 @@ Jenin follows a few simple principles:
 - Reuse the Java standard library whenever practical.
 - Resolve as much work as possible during parsing instead of execution.
 - Optimize architecture before micro-optimizations.
- ...but its currently empty?
- yes, because im still preparing the importamt stuff before wruting anything.
- ..more coming soon!
- - Salah Al-Refaee
+
+---
+
+> [!CAUTION]
+> The current implementation dont even have a parser.
+> if you want to write a program, be sure you know how AST works
+> Sont worry, ill write a parser soon!
+
+---
+
+## Build & Usage
+To build the language, simple execute:
+```
+bash build.sh
+```
+then execute:
+```
+java -jar target/jenin.jar <path>
+#                          ^^^^^^
+# something should go here when i build the parser
+```
+
+## License
+this project is licensed under the MIT License.
+Copyright (C) 2026 Salah Al-Refaee
